@@ -306,7 +306,7 @@ Example (OpenJPA):
 > https://svn.apache.org/repos/asf/incubator/openjpa
 
 #### Git Repositories:
-It is conventional to use all lower case, dash-separated (-) repository names. Podling Git repositories do not need an `incubator-` prefix.
+It is conventional to use all lower case, dash-separated (-) repository names.
 
 Example (BlueMarlin):
 > https://gitbox.apache.org/repos/asf/bluemarlin.git
