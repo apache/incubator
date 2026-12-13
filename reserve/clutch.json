@@ -221,14 +221,14 @@
       }
     },
     "reportingGroup": "January, April, July, October",
-    "reportingMonthly": true,
+    "reportingMonthly": false,
     "repositories": [
       [
         "amoro",
         {
           "description": "Apache Amoro(incubating) is a Lakehouse management system bui...",
           "last_update_int": 1796982807,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
+          "last_update_txt": "2 days ago",
           "nocommit": false
         }
       ],
@@ -246,7 +246,7 @@
         {
           "description": "Apache Amoro Website",
           "last_update_int": 1767794594,
-          "last_update_txt": "48 weeks ago",
+          "last_update_txt": "49 weeks ago",
           "nocommit": false
         }
       ]
@@ -359,7 +359,7 @@
         {
           "description": "Apache Asyncband™ (Incubating): Composable, runtime-agnostic ...",
           "last_update_int": 1796910856,
-          "last_update_txt": "2 days ago",
+          "last_update_txt": "3 days ago",
           "nocommit": false
         }
       ],
@@ -368,7 +368,7 @@
         {
           "description": "Apache Asyncband™ (Incubating) Website",
           "last_update_int": 1796311307,
-          "last_update_txt": "9 days ago",
+          "last_update_txt": "10 days ago",
           "nocommit": false
         }
       ]
@@ -643,8 +643,8 @@
         "burr",
         {
           "description": "Build applications that make decisions (chatbots, agents, sim...",
-          "last_update_int": 1796993620,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
+          "last_update_int": 1797144077,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ]
@@ -734,8 +734,8 @@
         "caldera",
         {
           "description": "Automated Adversary Emulation Platform",
-          "last_update_int": 1797039838,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797124930,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -886,6 +886,14 @@
         "size": "241758",
         "user": "emryzhang"
       },
+      "apache-casbin-ex-1.14.0-incubating-src.tar.gz": {
+        "dtm": "12/13/2026",
+        "folder": "casbin-ex-1.14.0-incubating",
+        "hash": "sha512",
+        "revision": "r90107",
+        "size": "73340",
+        "user": "emryzhang"
+      },
       "apache-casbin-govaluate-1.11.0-incubating-src.tar.gz": {
         "dtm": "12/06/2026",
         "folder": "govaluate-1.11.0-incubating",
@@ -950,6 +958,14 @@
         "size": "159353",
         "user": "emryzhang"
       },
+      "apache-casbin-lua-1.47.0-incubating-src.tar.gz": {
+        "dtm": "12/13/2026",
+        "folder": "lua/1.47.0",
+        "hash": "sha512",
+        "revision": "r90107",
+        "size": "89020",
+        "user": "emryzhang"
+      },
       "apache-casbin-net-2.21.4-incubating-src.tar.gz": {
         "dtm": "12/06/2026",
         "folder": "casbin-net-2.21.4-incubating",
@@ -964,6 +980,22 @@
         "hash": "sha512",
         "revision": "r89911",
         "size": "201344",
+        "user": "emryzhang"
+      },
+      "apache-casbin-pycasbin-2.9.0-incubating-src.tar.gz": {
+        "dtm": "12/13/2026",
+        "folder": "pycasbin-2.9.0-incubating",
+        "hash": "sha512",
+        "revision": "r90107",
+        "size": "133128",
+        "user": "emryzhang"
+      },
+      "apache-casbin-rs-3.0.0-incubating-src.tar.gz": {
+        "dtm": "12/13/2026",
+        "folder": "rust-3.0.0-incubating",
+        "hash": "sha512",
+        "revision": "r90107",
+        "size": "97696",
         "user": "emryzhang"
       },
       "apache-casbin-sqlx-adapter-1.9.0-incubating-src.tar.gz": {
@@ -983,7 +1015,7 @@
         {
           "description": "Apache Casbin: an authorization library that supports access ...",
           "last_update_int": 1797053758,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -1000,8 +1032,8 @@
         "casbin-Casbin.NET",
         {
           "description": "Apache Casbin",
-          "last_update_int": 1797057312,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797150337,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -1316,7 +1348,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1797055023,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -1486,8 +1518,8 @@
         "casbin-ex",
         {
           "description": "Apache Casbin",
-          "last_update_int": 1797058700,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797148272,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -1568,7 +1600,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1795100332,
-          "last_update_txt": "23 days ago",
+          "last_update_txt": "24 days ago",
           "nocommit": false
         }
       ],
@@ -1622,7 +1654,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1788964771,
-          "last_update_txt": "13 weeks ago",
+          "last_update_txt": "14 weeks ago",
           "nocommit": false
         }
       ],
@@ -1631,7 +1663,7 @@
         {
           "description": "Apache Casbin jcasbin",
           "last_update_int": 1797056568,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -1685,7 +1717,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1795279745,
-          "last_update_txt": "21 days ago",
+          "last_update_txt": "22 days ago",
           "nocommit": false
         }
       ],
@@ -2062,8 +2094,8 @@
         "casbin-lua-casbin",
         {
           "description": "Apache Casbin",
-          "last_update_int": 1797053004,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797150337,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -2126,7 +2158,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1793812644,
-          "last_update_txt": "5 weeks ago",
+          "last_update_txt": "6 weeks ago",
           "nocommit": false
         }
       ],
@@ -2216,7 +2248,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1797058265,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -2261,7 +2293,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1765986418,
-          "last_update_txt": "51 weeks ago",
+          "last_update_txt": "52 weeks ago",
           "nocommit": false
         }
       ],
@@ -2450,7 +2482,7 @@
         {
           "description": "Apache Casbin Node Extensions: storage adapters, watchers, fr...",
           "last_update_int": 1796915001,
-          "last_update_txt": "2 days ago",
+          "last_update_txt": "3 days ago",
           "nocommit": false
         }
       ],
@@ -2575,8 +2607,8 @@
         "casbin-pycasbin",
         {
           "description": "Apache Casbin pycasbin",
-          "last_update_int": 1797043132,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797148272,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -2675,7 +2707,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1797042765,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -2846,7 +2878,7 @@
         {
           "description": "Apache Casbin Rust",
           "last_update_int": 1797058618,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -3017,7 +3049,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1775660349,
-          "last_update_txt": "35 weeks ago (bot)",
+          "last_update_txt": "36 weeks ago (bot)",
           "nocommit": false
         }
       ],
@@ -3160,8 +3192,8 @@
         "casbin-website",
         {
           "description": "Apache Casbin Website",
-          "last_update_int": 1797077685,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797134948,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -3215,7 +3247,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1795630491,
-          "last_update_txt": "17 days ago",
+          "last_update_txt": "18 days ago",
           "nocommit": false
         }
       ],
@@ -3249,7 +3281,7 @@
       ],
       [
         "45",
-        "14 is a large number of release distributions. Non-current releases should be removed"
+        "18 is a large number of release distributions. Non-current releases should be removed"
       ]
     ]
   },
@@ -3421,7 +3453,7 @@
         {
           "description": "Backup Utility for Apache Cloudberry (Incubating)",
           "last_update_int": 1796981334,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
+          "last_update_txt": "2 days ago",
           "nocommit": false
         }
       ],
@@ -3475,7 +3507,7 @@
         {
           "description": "Platform Extension Framework (PXF) for Apache Cloudberry (Inc...",
           "last_update_int": 1796758390,
-          "last_update_txt": "4 days ago",
+          "last_update_txt": "5 days ago",
           "nocommit": false
         }
       ],
@@ -3484,7 +3516,7 @@
         {
           "description": "Website sources for Apache Cloudberry™️ (Incubating)",
           "last_update_int": 1796914067,
-          "last_update_txt": "2 days ago",
+          "last_update_txt": "3 days ago",
           "nocommit": false
         }
       ]
@@ -3932,8 +3964,8 @@
         "hamilton",
         {
           "description": "Apache Hamilton helps data scientists and engineers define te...",
-          "last_update_int": 1796515748,
-          "last_update_txt": "7 days ago",
+          "last_update_int": 1797136404,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -5411,7 +5443,7 @@
         {
           "description": "Apache KIE (Knowledge Is Everything) is the home of Drools, O...",
           "last_update_int": 1797055177,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -5429,7 +5461,7 @@
         {
           "description": "Apache KIE documentation repository for Kogito",
           "last_update_int": 1796954053,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
+          "last_update_txt": "2 days ago",
           "nocommit": false
         }
       ],
@@ -5483,7 +5515,7 @@
         {
           "description": "Apache KIE",
           "last_update_int": 1777489977,
-          "last_update_txt": "32 weeks ago",
+          "last_update_txt": "33 weeks ago",
           "nocommit": false
         }
       ],
@@ -5582,7 +5614,7 @@
         {
           "description": "Apache KIE",
           "last_update_int": 1797084835,
-          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
           "nocommit": false
         }
       ],
@@ -5796,7 +5828,7 @@
         "maka",
         {
           "description": "Apache Maka (Incubating) is a high-performance agent workspac...",
-          "last_update_int": 1797125440,
+          "last_update_int": 1797165259,
           "last_update_txt": "<span style='color: #070;'>&lt;15 minutes ago</span>",
           "nocommit": false
         }
@@ -5882,8 +5914,8 @@
         "nullaway",
         {
           "description": "Apache Nullaway",
-          "last_update_int": 1796990442,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
+          "last_update_int": 1797165564,
+          "last_update_txt": "<span style='color: #070;'>&lt;15 minutes ago</span>",
           "nocommit": false
         }
       ]
@@ -6056,7 +6088,7 @@
         {
           "description": "Apache openserverless",
           "last_update_int": 1795527863,
-          "last_update_txt": "18 days ago",
+          "last_update_txt": "19 days ago",
           "nocommit": false
         }
       ],
@@ -6164,7 +6196,7 @@
         {
           "description": "Apache openserverless",
           "last_update_int": 1795528801,
-          "last_update_txt": "18 days ago",
+          "last_update_txt": "19 days ago",
           "nocommit": false
         }
       ],
@@ -6305,7 +6337,7 @@
         "ossie",
         {
           "description": "Apache Ossie, industry wide specification effort to standardi...",
-          "last_update_int": 1797099933,
+          "last_update_int": 1797138416,
           "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
@@ -6314,7 +6346,7 @@
         "ossie-converters",
         {
           "description": "Apache Ossie, industry wide specification effort to standardi...",
-          "last_update_int": 1797099040,
+          "last_update_int": 1797141577,
           "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
@@ -6480,7 +6512,7 @@
         {
           "description": "Change Detection for Continuous Performance Engineering",
           "last_update_int": 1796241078,
-          "last_update_txt": "10 days ago",
+          "last_update_txt": "11 days ago",
           "nocommit": false
         }
       ],
@@ -6777,7 +6809,7 @@
       }
     },
     "reportingGroup": "January, April, July, October",
-    "reportingMonthly": true,
+    "reportingMonthly": false,
     "repositories": [
       [
         "incubator-pegasus",
@@ -6872,7 +6904,7 @@
         {
           "description": "Apache Pouchdb",
           "last_update_int": 1797068345,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -7096,7 +7128,7 @@
         {
           "description": ":fire: Seata is an easy-to-use, high-performance, open source...",
           "last_update_int": 1797065022,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -7114,7 +7146,7 @@
         {
           "description": "Go implementation of Apache Seata (incubating)",
           "last_update_int": 1797042322,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -7123,7 +7155,7 @@
         {
           "description": "Go samples for Apache Seata (incubating)",
           "last_update_int": 1796482460,
-          "last_update_txt": "7 days ago",
+          "last_update_txt": "8 days ago",
           "nocommit": false
         }
       ],
@@ -7141,7 +7173,7 @@
         {
           "description": "Apache Seata(incubating) Samples for Java",
           "last_update_int": 1795893768,
-          "last_update_txt": "14 days ago",
+          "last_update_txt": "15 days ago",
           "nocommit": false
         }
       ],
@@ -7149,8 +7181,8 @@
         "incubator-seata-website",
         {
           "description": "Apache Seata(incubating) Website",
-          "last_update_int": 1797121423,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 hours ago</span>",
+          "last_update_int": 1797164267,
+          "last_update_txt": "<span style='color: #070;'>&lt;30 minutes ago</span>",
           "nocommit": false
         }
       ]
@@ -7320,7 +7352,7 @@
         {
           "description": "Apache Texera Website",
           "last_update_int": 1796666811,
-          "last_update_txt": "5 days ago",
+          "last_update_txt": "6 days ago",
           "nocommit": false
         }
       ],
@@ -7328,8 +7360,8 @@
         "texera",
         {
           "description": "Human-AI Collaborative Data Science Using Visual Workflows",
-          "last_update_int": 1797108214,
-          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
+          "last_update_int": 1797165400,
+          "last_update_txt": "<span style='color: #070;'>&lt;15 minutes ago</span>",
           "nocommit": false
         }
       ],
@@ -7634,7 +7666,7 @@
         {
           "description": "Apache XTable (incubating) is a cross-table converter for lak...",
           "last_update_int": 1796679380,
-          "last_update_txt": "5 days ago",
+          "last_update_txt": "6 days ago",
           "nocommit": false
         }
       ],
@@ -7643,7 +7675,7 @@
         {
           "description": "Apache xtable",
           "last_update_int": 1795543093,
-          "last_update_txt": "18 days ago",
+          "last_update_txt": "19 days ago",
           "nocommit": false
         }
       ]
