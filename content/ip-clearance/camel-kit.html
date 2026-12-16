@@ -1,0 +1,347 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+               "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+  Licensed to the Apache Software Foundation (ASF) under one
+  or more contributor license agreements.  See the NOTICE file
+  distributed with this work for additional information
+  regarding copyright ownership.  The ASF licenses this file
+  to you under the Apache License, Version 2.0 (the
+  "License"); you may not use this file except in compliance
+  with the License.  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing,
+  software distributed under the License is distributed on an
+  "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+  KIND, either express or implied.  See the License for the
+  specific language governing permissions and limitations
+  under the License. 
+-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <link rel="stylesheet" href="../style/bootstrap-1-3-0-min.css" type="text/css" />
+  <link rel="stylesheet" href="../style/style.css" type="text/css" />
+  <script src="https://www.apachecon.com/event-images/snippet.js"></script>
+        <title>Camel Kit Codebase Intellectual Property (IP) Clearance Status - Apache Incubator</title>
+  
+ </head>
+ <body>
+ <div class="container">
+  <div class="row"><div class="span6"><a href="https://www.apache.org/"><img src="http://www.apache.org/img/asf_logo.png" alt="The Apache Software Foundation" border="0" style="margin-top: 2px" height="88"/></a></div>
+<div class="span7"><a href="/"><img src="https://incubator.apache.org/images/incubator_feather_egg_logo_sm.png" alt="The Apache Software Foundation Incubator" border="0" style="margin-top: 2px" height="88"/></a></div>
+<div class="span2"><a href="https://www.apache.org/foundation/contributing.html"><img src="https://www.apache.org/images/SupportApache-small.png" height="100" width="100"/></a></div>
+</div>
+  <div class="row"><div class="span16"><hr noshade="noshade" size="1"/></div></div>
+  <div class="row">
+   <div class="span4">
+    <form action="http://www.google.com/search" method="get">
+     <input value="incubator.apache.org" name="sitesearch" type="hidden"/>
+     <input size="20" name="q" id="query" type="text" value="search..."
+      onclick="if(this.value == 'search...') {this.value = ''}"/>
+     <input name="Search" value="Go" type="submit"/>
+    </form>
+          <div class="menuheader">General</div>
+    <menu compact="compact">
+          <li><a href="../index.html">Welcome</a></li> 
+          <li><a href="../cookbook/">Incubator Cookbook</a></li> 
+          <li><a href="../policy/incubation.html">Incubation Policy</a></li> 
+          <li><a href="../guides/roles_and_responsibilities.html">Roles and Responsibilities</a></li> 
+          <li><a href="../faq.html">General FAQ</a></li> 
+          <li><a href="http://wiki.apache.org/incubator">Incubator Wiki</a></li> 
+          <li><a href="../whoweare.html">Who We Are</a></li> 
+            </menu>
+      <div class="menuheader">Status</div>
+    <menu compact="compact">
+          <li><a href="../projects">Project List</a></li> 
+          <li><a href="../clutch">Clutch Report</a></li> 
+          <li><a href="../ip-clearance">IP Clearance</a></li> 
+            </menu>
+      <div class="menuheader">Entry Guides</div>
+    <menu compact="compact">
+          <li><a href="../guides/proposal.html">Proposal Guide</a></li> 
+            </menu>
+      <div class="menuheader">Podling Guides</div>
+    <menu compact="compact">
+          <li><a href="../guides/committer.html">Podling Committers</a></li> 
+          <li><a href="../guides/ppmc.html">Podling PMC (PPMC)</a></li> 
+          <li><a href="../guides/mentor.html">Podling Mentor</a></li> 
+          <li><a href="../guides/releasemanagement.html">Podling Releases</a></li> 
+          <li><a href="../guides/branding.html">Podling Branding/Publicity</a></li> 
+          <li><a href="../guides/sites.html">Podling Websites</a></li> 
+          <li><a href="../guides/graduation.html">Graduation</a></li> 
+          <li><a href="../guides/retirement.html">Retirement</a></li> 
+            </menu>
+      <div class="menuheader">Other Guides</div>
+    <menu compact="compact">
+          <li><a href="../guides/participation.html">Participation</a></li> 
+          <li><a href="../faq.html">General FAQ</a></li> 
+          <li><a href="../guides/chair.html">IPMC Chair</a></li> 
+          <li><a href="../guides/lists.html">Mailing Lists</a></li> 
+          <li><a href="../guides/website.html">Incubator Website</a></li> 
+            </menu>
+      <div class="menuheader">ASF</div>
+    <menu compact="compact">
+          <li><a href="http://www.apache.org/foundation/how-it-works.html">How Apache Works</a></li> 
+          <li><a href="http://www.apache.org/dev/">Developer Documentation</a></li> 
+          <li><a href="http://www.apache.org/foundation/">Foundation</a></li> 
+          <li><a href="http://www.apache.org/foundation/sponsorship.html">Sponsor Apache</a></li> 
+          <li><a href="http://www.apache.org/foundation/thanks.html">Thanks</a></li> 
+            </menu>
+    <div id="menuheader">
+      <a class="acevent" data-format="square" data-width="135" data-mode="light" data-event="random"></a>
+    </div>
+   </div>
+   
+   <div class="span12">
+            <h2 id='Camel+Kit+Codebase+Intellectual+Property+%28IP%29+Clearance+Status'><img src="../images/redarrow.gif" />Camel Kit Codebase Intellectual Property (IP) Clearance Status</h2>
+<div class="section-content">
+</div>
+        <h2 id='Description'><img src="../images/redarrow.gif" />Description</h2>
+<div class="section-content">
+<p>
+        Camel Kit provides AI-agent workflows for the full Apache Camel integration
+        lifecycle. It is a set of Markdown skills that guide AI coding agents, a
+        JBang-based Java CLI that installs those skills into user workspaces, a
+        project-graph analyzer, an Apache Camel JBang plugin, and a standalone
+        "Knowledge" MCP server for searching Camel documentation, release notes,
+        CVE advisories and component metadata.
+      </p>
+<p>
+        Provenance chain:
+      </p>
+<ul>
+        <li>Developed outside the ASF in the personal GitHub repository
+            <a href="https://github.com/luigidemasi/camel-kit">https://github.com/luigidemasi/camel-kit</a>,
+            primarily by Luigi De Masi, with contributions from Jinal Sarvaiya,
+            Federico Mariani and one further contributor.</li>
+        <li>Donated to the Apache Camel PMC and imported, with full history, into
+            <a href="https://github.com/apache/camel-kit">https://github.com/apache/camel-kit</a>.
+            Donation proposal / discussion on dev@camel.apache.org:
+            <a href="https://lists.apache.org/thread.html/2std71z4hpw455zo64g5c8h3460chs5l">https://lists.apache.org/thread.html/2std71z4hpw455zo64g5c8h3460chs5l</a>.</li>
+        <li>All contributions are the individual authors' own personal work and are
+            covered by their ASF Individual CLAs; no contribution was made as work for
+            hire, so neither a Corporate CLA nor a Software Grant Agreement is required.
+            Copyright reassignment and per-contributor consent were gathered on the
+            donation/consent issue luigidemasi/camel-kit#263, where all four contributors
+            gave their +1 (see "Verify distribution rights").</li>
+      </ul>
+</div>
+        <h2 id='Project+info'><img src="../images/redarrow.gif" />Project info</h2>
+<div class="section-content">
+<ul>
+        <li>Which PMC will be responsible for the code: <strong>Apache Camel PMC</strong></li>
+      </ul>
+<ul>
+        <li>Into which existing project/module: a stand-alone repository
+            (<a href="https://github.com/apache/camel-kit">apache/camel-kit</a>)
+            under the Apache Camel umbrella</li>
+      </ul>
+<ul>
+        <li>Officer or member managing donation: <strong>Andrea Cosentino</strong>
+            (Apache Member, Apache Camel PMC, acosentino@apache.org)</li>
+      </ul>
+<p>
+        <em>Completed tasks are shown by the completion date (YYYY-MM-dd).</em>
+      </p>
+<h3 id='Identify+the+codebase'>Identify the codebase</h3>
+<div class="section-content">
+<table class="colortable" width="100%">
+            <tr>
+              <th>date</th>
+              <th>item</th>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>If applicable, make sure that any associated name does not already
+                  exist and is not already trademarked for an existing software
+                  product. — Confirmed. "Camel Kit" is used under the existing Apache
+                  Camel trademark, within the Apache Camel umbrella, with Camel PMC
+                  agreement.</td>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Donated codebase: https://github.com/luigidemasi/camel-kit
+                  at commit <code>6fc50b29905fd730367fe18ab8b8d3ef4ff9e2b2</code>
+                  (commit-date <code>2026-10-20</code>, "fix #245: conditional
+                  instructions in the generated custom_modes.yaml"),
+                  imported with full history into https://github.com/apache/camel-kit.
+                  The history begins with commit
+                  <code>9def7e097896cf25bec2aaea5ceb4ebd3cf69ed3</code>
+                  (commit-date <code>2026-02-11</code>, "initial version").
+                  Development on apache/camel-kit has continued since this snapshot;
+                  those post-import commits are ordinary ASF-side contributions under
+                  the committers' ICLAs and are not part of this donation.</td>
+            </tr>
+        </table>
+<p>
+          SHA1 sum for donated software: <code>da4c135a74d32897be9ad78901e6b24285d73d29</code>
+          (computed via <code>git archive 6fc50b29905fd730367fe18ab8b8d3ef4ff9e2b2 | sha1sum</code>,
+          git 2.56.1).
+          <!-- Note: this pins the tip tree only. If the whole repo history is the unit
+               of donation, list the SHA1 of each donated branch/tag via `git show-ref`,
+               mirroring cassandra-nodejs-driver.xml. -->
+        </p>
+<h4 id='Copyright'>Copyright</h4>
+<div class="section-content">
+<table class="colortable" width="100%">
+            <tr>
+              <th>date</th>
+              <th>item</th>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Check and make sure that the papers that transfer rights to the ASF
+                  have been received. — <strong>No Software Grant Agreement is being
+                  filed and no Corporate CLA is required.</strong> All contributions are
+                  the individual authors' own personal work (not work for hire), each
+                  covered by the author's ASF Individual CLA. Copyright reassignment and
+                  relicensing to the ASF are confirmed by each author's +1 consent on the
+                  donation/consent issue luigidemasi/camel-kit#263 (ref below).</td>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Check and make sure that the files that have been donated have been
+                  updated to reflect the new ASF copyright. — DONE. The Java packages
+                  were renamed from <code>io.github.luigidemasi</code> to
+                  <code>org.apache.camel.kit</code>, a top-level Apache-2.0
+                  <code>LICENSE</code> and a <code>NOTICE</code> file are present, and
+                  the standard ASF source license header is applied to all first-party
+                  source and enforced in the build (mycila license-maven-plugin check,
+                  wired into the sourcecheck gate) by apache/camel-kit#285 (merged).</td>
+            </tr>
+          </table>
+<p>
+            Identify name recorded for software grant: <em>N/A — no Software Grant
+            Agreement is being filed. All contributions are the authors' personal work,
+            each covered by their ASF Individual CLA. Per-contributor consent is recorded
+            on the donation/consent issue luigidemasi/camel-kit#263 and in this
+            IP-clearance filing.</em>
+          </p>
+</div>
+<h4 id='Verify+distribution+rights'>Verify distribution rights</h4>
+<div class="section-content">
+<p>
+            Individuals holding existing distribution rights (authors of the donated
+            snapshot); all contributed as their own personal work. Consent to the
+            donation and copyright reassignment to the ASF was given as a +1 from every
+            contributor on the donation/consent issue
+            <a href="https://github.com/luigidemasi/camel-kit/issues/263">luigidemasi/camel-kit#263</a>.
+          </p>
+<ul>
+            <li>Luigi De Masi (@luigidemasi) — primary author; personal work; ICLA on
+                file. Consented (+1) on #263.</li>
+            <li>Jinal Sarvaiya (@Jinal-Sarvaiya) — personal work; ICLA submitted
+                2026-12-15. Consented (+1) on #263.</li>
+            <li>Federico Mariani (@Croway) — Apache Camel committer, ICLA on file;
+                personal work. Consented (+1) on #263.</li>
+            <li>"vincenzo" &lt;vaprea@gmail.com&gt; (@vaprea) — non-committer; a single
+                one-line README documentation fix, de minimis and licensed to the project
+                on submission (inbound=outbound, Apache-2.0). Consented (+1) on #263.
+                No ICLA is required for this contribution.</li>
+          </ul>
+<table class="colortable" width="100%">
+            <tr>
+              <th>date</th>
+              <th>item</th>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Check that all active committers have a signed CLA on record. — All
+                  contributions are personal work. The committer-authors have ASF
+                  Individual CLAs on file — Luigi De Masi and Federico Mariani (an Apache
+                  Camel committer); Jinal Sarvaiya's ICLA was submitted on 2026-12-15. The
+                  one non-committer contribution (a single one-line README fix by @vaprea)
+                  is de minimis and was licensed on submission (inbound=outbound,
+                  Apache-2.0). All four contributors also gave their +1 consent on the
+                  donation/consent issue
+                  <a href="https://github.com/luigidemasi/camel-kit/issues/263">luigidemasi/camel-kit#263</a>,
+                  which is the durable consent record for this filing.</td>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Remind active committers that they are responsible for ensuring that
+                  a Corporate CLA is recorded if such is required to authorize their
+                  contributions under their individual CLA. — Not applicable: all
+                  contributions are the authors' own personal work, so no Corporate CLA
+                  is required; each author's Individual CLA covers their contribution.</td>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Check and make sure that for all items included with the distribution
+                  that are not under the Apache license, we have the right to combine
+                  with Apache-licensed code and redistribute. — Reviewed. All first-party
+                  source is Apache-2.0 (top-level <code>LICENSE</code>). Bundled
+                  third-party files are all Apache-2.0: the Maven wrapper
+                  (<code>mvnw</code>, <code>.mvn/wrapper</code>) and the ONNX model
+                  weights shipped in the Knowledge MCP
+                  (<code>knowledge/mcp/src/main/resources/models/</code>: the IBM Granite
+                  <code>granite-embedding-small-english-r2</code> embedding model and the
+                  <code>ms-marco-MiniLM-L-6-v2</code> reranker). The bundled "Knowledge"
+                  index and the agent templates under <code>templates/*</code> are
+                  first-party, generated/authored content. Third-party bundled files are
+                  attributed in the generated binary <code>NOTICE</code>/<code>LICENSE</code>.</td>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Check and make sure that all items depended upon by the project are
+                  covered by one or more of the following approved licenses: Apache,
+                  BSD, Artistic, MIT/X, MIT/W3C, MPL 1.1, or something with essentially
+                  the same terms. — Audited across the whole reactor (license-maven-plugin
+                  aggregate-add-third-party, 489 dependencies incl. transitive). Result:
+                  every distributed dependency is ASF Category A (the large majority —
+                  Apache-2.0, BSD, MIT) or Category B (EPL 1.0/2.0, CDDL, EDL — e.g.
+                  Vert.x, Eclipse Sisu, the Maven resolver/mima, JRuby), the latter
+                  attributed in the generated binary <code>NOTICE</code>/<code>LICENSE</code>.
+                  Dual/tri-licensed artifacts are taken under their approved option
+                  (<code>jffi</code> under Apache-2.0; <code>jruby</code> and the Jakarta
+                  APIs under EPL-2.0). No Category X (GPL/LGPL/AGPL-only) license appears
+                  in the distributed set; the only GPL-family artifacts without a dual
+                  approved option (<code>jdk-classfile-backport</code> GPLv2+CPE,
+                  <code>javax.annotation-api</code> CDDL+GPL) are <strong>test-scope</strong>
+                  and not distributed.</td>
+            </tr>
+            <tr>
+              <td>2026-12-16</td>
+              <td>Discussion about how best to accept the code. See the
+                  dev@camel.apache.org donation thread:
+                  <a href="https://lists.apache.org/thread.html/2std71z4hpw455zo64g5c8h3460chs5l">https://lists.apache.org/thread.html/2std71z4hpw455zo64g5c8h3460chs5l</a>.</td>
+            </tr>
+          </table>
+<p>The result of the above checks: Camel Kit is distributed under the
+             Apache License, Version 2.0.</p>
+</div>
+</div>
+<h3 id='Organizational+acceptance+of+responsibility+for+the+project'>Organizational acceptance of responsibility for the project</h3>
+<div class="section-content">
+<p>
+          Related VOTEs / organizational acceptance:
+        </p>
+<ul>
+          <li>The Apache Camel PMC has accepted responsibility for the code: the
+              <a href="https://github.com/apache/camel-kit">apache/camel-kit</a>
+              repository exists under the Apache Camel umbrella and the donation has been
+              imported there, reflecting the PMC's acceptance.</li>
+          <li>Per the IP-clearance template, the acceptance VOTE may be held before or
+              after clearance and lazy consensus is acceptable, so a separate formal
+              [VOTE] is optional here.</li>
+        </ul>
+</div>
+</div>
+       </div>
+   </div>
+  
+   <div class="row"><div class="span16"><hr noshade="noshade" size="1"/></div></div>
+  <div class="row">
+   <div class="span16 footer">
+     Copyright &#169; 2009-2026 The Apache Software Foundation<br />
+     Licensed under the <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>.<br/>
+     Apache Incubator, Apache, the Apache feather logo, and the Apache Incubator project logo are trademarks of The Apache Software Foundation.
+     
+     
+    </div>
+  </div>
+ </div> 
+ </body>
+</html>
