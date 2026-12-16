@@ -228,7 +228,7 @@
         {
           "description": "Apache Amoro(incubating) is a Lakehouse management system bui...",
           "last_update_int": 1797421613,
-          "last_update_txt": "<span style='color: #070;'>&lt; 4 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -260,15 +260,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=amoro.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/amoro/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/incubator-amoro/issues",
       "wiki": "",
       "www": "http://amoro.apache.org"
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "18",
         "Has not provided a wiki link"
@@ -276,124 +272,6 @@
       [
         "45",
         "16 is a large number of release distributions. Non-current releases should be removed"
-      ]
-    ]
-  },
-  "asyncband": {
-    "description": "Asyncband is a runtime-agnostic library providing essential synchronization primitives for asynchronous Rust programming.",
-    "fullName": "Asyncband",
-    "hasMailListCommits": "http://mail-archives.apache.org/mod_mbox/asyncband-commits",
-    "hasMailListDev": "http://mail-archives.apache.org/mod_mbox/asyncband-dev",
-    "ldap": {
-      "members": [
-        "andylokandy",
-        "ariesdevil",
-        "iqwqi",
-        "jbonofre",
-        "nanami",
-        "orthur",
-        "tison",
-        "twice",
-        "xuanwo",
-        "xyz"
-      ],
-      "numberCommitters": 10,
-      "numberCommittersNew": 0,
-      "numberPMCEquals": true,
-      "numberPMCMembers": 10,
-      "owners": [
-        "andylokandy",
-        "ariesdevil",
-        "iqwqi",
-        "jbonofre",
-        "nanami",
-        "orthur",
-        "tison",
-        "twice",
-        "xuanwo",
-        "xyz"
-      ]
-    },
-    "mentors": [
-      [
-        "Hao Ding",
-        "xuanwo"
-      ],
-      [
-        "Zili Chen",
-        "tison"
-      ],
-      [
-        "Jean-Baptiste Onofré",
-        "jbonofre"
-      ],
-      [
-        "Mingyang Liu",
-        "twice"
-      ]
-    ],
-    "news": [
-      "2026-11-18 Jinlin Zhu (nanami) added to the PPMC and committers.",
-      "2026-11-18 <a href=\"https://lists.apache.org/thread/vc2n9zlb7rxx7mr43z7r93ylt9xgjszn\">Yijun Zhao welcomed to the PPMC.</a>",
-      "2026-11-16 Apache Asyncband (Incubating) 0.8.0 released; <a href=\"https://lists.apache.org/thread/99qo4fjk8psh99h5g3wkwwoh1yv5r49q\">announced on November 17</a>.",
-      "2026-11-01 <a href=\"https://lists.apache.org/thread/zgfjok60pcsfsdgb2dv2mvok9c6yzk0v\">Graduation readiness discussion started.</a>",
-      "2026-10-25 <a href=\"https://lists.apache.org/thread/8w8whrndgrd66joq0qzyqkvh0wcofmnl\">Apache Asyncband (Incubating) 0.7.4 released.</a>",
-      "2026-09-29 Apache Asyncband (Incubating) 0.7.3 released; <a href=\"https://lists.apache.org/thread/8f6kyd5pxfzshy3ofqj1vylnc6xfl3jh\">announced on September 30</a>.",
-      "2026-09-29 <a href=\"https://lists.apache.org/thread/wjh3yhkzmy3j8z5k6vxk9v25w9bmo1sd\">Bohao Zhang welcomed to the PPMC.</a>",
-      "2026-09-11 First ASF-approved release, Apache Asyncband (Incubating) 0.7.2, completed; see the <a href=\"https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/451978968/October2026\">October report</a>.",
-      "2026-08-18 Project enters incubation."
-    ],
-    "podlingName": "Asyncband",
-    "rawReportingGroup": "group-2",
-    "releases": {
-      "apache-asyncband-0.8.1-incubating-src.tar.gz": {
-        "dtm": "11/30/2026",
-        "folder": "0.8.1",
-        "hash": "sha512",
-        "revision": "r89740",
-        "size": "346496",
-        "user": "tison"
-      }
-    },
-    "reportingGroup": "February, May, August, November",
-    "reportingMonthly": true,
-    "repositories": [
-      [
-        "asyncband",
-        {
-          "description": "Apache Asyncband™ (Incubating): Composable, runtime-agnostic ...",
-          "last_update_int": 1796910856,
-          "last_update_txt": "6 days ago",
-          "nocommit": false
-        }
-      ],
-      [
-        "asyncband-site",
-        {
-          "description": "Apache Asyncband™ (Incubating) Website",
-          "last_update_int": 1796311307,
-          "last_update_txt": "13 days ago",
-          "nocommit": false
-        }
-      ]
-    ],
-    "resource": "asyncband",
-    "sponsor": "Incubator",
-    "startDate": "2026-08-18",
-    "statusAge": 24,
-    "statusLastUpdated": "2026-11-22",
-    "urls": {
-      "git": "https://gitbox.apache.org/repos/asf?p=asyncband.git;a=tree;hb=HEAD",
-      "keys": "https://downloads.apache.org/incubator/asyncband/KEYS",
-      "svn": "",
-      "tracker": "https://github.com/apache/asyncband/issues",
-      "wiki": "",
-      "www": "https://asyncband.apache.org"
-    },
-    "zFixMeList": [
-      [
-        "18",
-        "Has not provided a wiki link"
       ]
     ]
   },
@@ -520,7 +398,7 @@
         {
           "description": "Apache BifroMQ (Incubating) Website",
           "last_update_int": 1796870380,
-          "last_update_txt": "6 days ago",
+          "last_update_txt": "7 days ago",
           "nocommit": false
         }
       ],
@@ -529,7 +407,7 @@
         {
           "description": "Apache BifroMQ Tenon is a satellite project of Apache BifroMQ...",
           "last_update_int": 1797425358,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ]
@@ -647,8 +525,8 @@
         "burr",
         {
           "description": "Build applications that make decisions (chatbots, agents, sim...",
-          "last_update_int": 1797296896,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
+          "last_update_int": 1797457903,
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 hours ago</span>",
           "nocommit": false
         }
       ]
@@ -1316,7 +1194,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1795254695,
-          "last_update_txt": "25 days ago",
+          "last_update_txt": "26 days ago",
           "nocommit": false
         }
       ],
@@ -1667,7 +1545,7 @@
         {
           "description": "Apache Casbin jcasbin",
           "last_update_int": 1797056568,
-          "last_update_txt": "4 days ago",
+          "last_update_txt": "5 days ago",
           "nocommit": false
         }
       ],
@@ -1694,7 +1572,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1766301646,
-          "last_update_txt": "51 weeks ago",
+          "last_update_txt": "52 weeks ago",
           "nocommit": false
         }
       ],
@@ -2099,7 +1977,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1797421395,
-          "last_update_txt": "<span style='color: #070;'>&lt; 4 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -2594,7 +2472,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1768100385,
-          "last_update_txt": "48 weeks ago",
+          "last_update_txt": "49 weeks ago",
           "nocommit": false
         }
       ],
@@ -3089,7 +2967,7 @@
         {
           "description": "Apache Casbin",
           "last_update_int": 1794721173,
-          "last_update_txt": "4 weeks ago",
+          "last_update_txt": "5 weeks ago",
           "nocommit": false
         }
       ],
@@ -3196,8 +3074,8 @@
         "casbin-website",
         {
           "description": "Apache Casbin Website",
-          "last_update_int": 1797421903,
-          "last_update_txt": "<span style='color: #070;'>&lt; 4 hours ago</span>",
+          "last_update_int": 1797433689,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -3447,8 +3325,8 @@
         "cloudberry",
         {
           "description": "One advanced and mature open-source MPP (Massively Parallel P...",
-          "last_update_int": 1797430045,
-          "last_update_txt": "<span style='color: #070;'>&lt;30 minutes ago</span>",
+          "last_update_int": 1797448180,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -3457,7 +3335,7 @@
         {
           "description": "Backup Utility for Apache Cloudberry (Incubating)",
           "last_update_int": 1796981334,
-          "last_update_txt": "5 days ago",
+          "last_update_txt": "6 days ago",
           "nocommit": false
         }
       ],
@@ -3475,7 +3353,7 @@
         {
           "description": "Command Center for Apache Cloudberry (Incubating) - monitorin...",
           "last_update_int": 1796638738,
-          "last_update_txt": "9 days ago",
+          "last_update_txt": "10 days ago",
           "nocommit": false
         }
       ],
@@ -3520,7 +3398,7 @@
         {
           "description": "Website sources for Apache Cloudberry™️ (Incubating)",
           "last_update_int": 1797424879,
-          "last_update_txt": "<span style='color: #070;'>&lt; 2 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ]
@@ -3632,7 +3510,7 @@
         {
           "description": "Apache GeaFlow: A Streaming Graph Computing Engine.",
           "last_update_int": 1794996730,
-          "last_update_txt": "28 days ago",
+          "last_update_txt": "29 days ago",
           "nocommit": false
         }
       ],
@@ -3757,8 +3635,8 @@
         "incubator-graphar",
         {
           "description": "An open source, standard data file format for graph data stor...",
-          "last_update_int": 1797381809,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797456419,
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -3968,8 +3846,8 @@
         "hamilton",
         {
           "description": "Apache Hamilton helps data scientists and engineers define te...",
-          "last_update_int": 1797413478,
-          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
+          "last_update_int": 1797413555,
+          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
           "nocommit": false
         }
       ],
@@ -5447,7 +5325,7 @@
         {
           "description": "Apache KIE (Knowledge Is Everything) is the home of Drools, O...",
           "last_update_int": 1797351112,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 days ago</span>",
           "nocommit": false
         }
       ],
@@ -5474,7 +5352,7 @@
         {
           "description": "Apache KIE Examples repository with showcases on how to use K...",
           "last_update_int": 1796378118,
-          "last_update_txt": "12 days ago",
+          "last_update_txt": "13 days ago",
           "nocommit": false
         }
       ],
@@ -5627,7 +5505,7 @@
         {
           "description": "Apache KIE Website",
           "last_update_int": 1796872135,
-          "last_update_txt": "6 days ago",
+          "last_update_txt": "7 days ago",
           "nocommit": false
         }
       ]
@@ -5832,8 +5710,8 @@
         "maka",
         {
           "description": "Apache Maka (Incubating) is a high-performance agent workspac...",
-          "last_update_int": 1797431586,
-          "last_update_txt": "<span style='color: #070;'>&lt;5 minutes ago</span>",
+          "last_update_int": 1797453859,
+          "last_update_txt": "<span style='color: #070;'>&lt; 4 hours ago</span>",
           "nocommit": false
         }
       ]
@@ -5919,7 +5797,7 @@
         {
           "description": "Apache Nullaway",
           "last_update_int": 1797408387,
-          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
           "nocommit": false
         }
       ]
@@ -5933,15 +5811,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=nullaway.git;a=tree;hb=HEAD",
       "keys": "",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/nullaway/issues",
       "wiki": "",
       "www": ""
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "18",
         "Has not provided a wiki link"
@@ -6033,7 +5907,7 @@
         {
           "description": "Apache OpenServerless (incubating)",
           "last_update_int": 1795773887,
-          "last_update_txt": "19 days ago",
+          "last_update_txt": "20 days ago",
           "nocommit": false
         }
       ],
@@ -6051,7 +5925,7 @@
         {
           "description": "OpenServerless Admin API",
           "last_update_int": 1795519028,
-          "last_update_txt": "22 days ago",
+          "last_update_txt": "23 days ago",
           "nocommit": false
         }
       ],
@@ -6069,7 +5943,7 @@
         {
           "description": "Apache openserverless",
           "last_update_int": 1795519028,
-          "last_update_txt": "22 days ago",
+          "last_update_txt": "23 days ago",
           "nocommit": false
         }
       ],
@@ -6177,7 +6051,7 @@
         {
           "description": "Apache openserverless",
           "last_update_int": 1796034659,
-          "last_update_txt": "16 days ago",
+          "last_update_txt": "17 days ago",
           "nocommit": false
         }
       ],
@@ -6195,7 +6069,7 @@
         {
           "description": "Apache OpenServerless (incubating)",
           "last_update_int": 1795519028,
-          "last_update_txt": "22 days ago",
+          "last_update_txt": "23 days ago",
           "nocommit": false
         }
       ],
@@ -6263,15 +6137,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=openserverless.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/openserverless/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/openserverless/issues",
       "wiki": "https://cwiki.apache.org/confluence/display/OpenServerless",
       "www": "https://openserverless.apache.org"
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "41",
         "PGP KEYS file available without a distribution"
@@ -6349,8 +6219,8 @@
         "ossie",
         {
           "description": "Apache Ossie, industry wide specification effort to standardi...",
-          "last_update_int": 1797363696,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797435297,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -6358,8 +6228,8 @@
         "ossie-converters",
         {
           "description": "Apache Ossie, industry wide specification effort to standardi...",
-          "last_update_int": 1797388437,
-          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
+          "last_update_int": 1797439719,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -6391,15 +6261,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=ossie.git;a=tree;hb=HEAD",
       "keys": "",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/ossie/issues",
       "wiki": "",
       "www": "http://ossie.apache.org"
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "18",
         "Has not provided a wiki link"
@@ -6685,7 +6551,7 @@
         {
           "description": "Apache OzHera is an About Application Observable Platform in ...",
           "last_update_int": 1796180329,
-          "last_update_txt": "14 days ago",
+          "last_update_txt": "15 days ago",
           "nocommit": false
         }
       ],
@@ -6708,15 +6574,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=ozhera.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/ozhera/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/ozhera/issues",
       "wiki": "",
       "www": "http://ozhera.apache.org"
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "18",
         "Has not provided a wiki link"
@@ -6836,7 +6698,7 @@
         {
           "description": "Apache Pegasus - A horizontally scalable, strongly consistent...",
           "last_update_int": 1797430607,
-          "last_update_txt": "<span style='color: #070;'>&lt;30 minutes ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -6859,16 +6721,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=incubator-pegasus.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/pegasus/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/incubator-pegasus/issues",
       "wiki": "https://cwiki.apache.org/confluence/display/pegasus",
       "www": "http://pegasus.incubator.apache.org"
     },
-    "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ]
-    ]
+    "zFixMeList": []
   },
   "pouchdb": {
     "description": "PouchDB is an open-source JavaScript database inspired by Apache CouchDB that\n            is designed to run well within the browser.",
@@ -6929,7 +6786,7 @@
         {
           "description": "Apache Pouchdb",
           "last_update_int": 1797068345,
-          "last_update_txt": "4 days ago",
+          "last_update_txt": "5 days ago",
           "nocommit": false
         }
       ],
@@ -6938,7 +6795,7 @@
         {
           "description": "Apache pouchdb",
           "last_update_int": 1796034237,
-          "last_update_txt": "16 days ago",
+          "last_update_txt": "17 days ago",
           "nocommit": false
         }
       ]
@@ -7169,7 +7026,7 @@
         {
           "description": ":fire: Seata is an easy-to-use, high-performance, open source...",
           "last_update_int": 1797414615,
-          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
+          "last_update_txt": "<span style='color: #070;'>&lt; 1 day ago</span>",
           "nocommit": false
         }
       ],
@@ -7178,7 +7035,7 @@
         {
           "description": "Command-line administration tool for Apache Seata (incubating)",
           "last_update_int": 1796096179,
-          "last_update_txt": "15 days ago",
+          "last_update_txt": "16 days ago",
           "nocommit": false
         }
       ],
@@ -7222,8 +7079,8 @@
         "incubator-seata-website",
         {
           "description": "Apache Seata(incubating) Website",
-          "last_update_int": 1797431776,
-          "last_update_txt": "<span style='color: #070;'>&lt;1 minute ago</span>",
+          "last_update_int": 1797432929,
+          "last_update_txt": "<span style='color: #070;'>&lt; 12 hours ago</span>",
           "nocommit": false
         }
       ]
@@ -7237,15 +7094,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=incubator-seata.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/seata/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/incubator-seata/issues",
       "wiki": "",
       "www": "https://seata.apache.org"
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "18",
         "Has not provided a wiki link"
@@ -7405,8 +7258,8 @@
         "texera",
         {
           "description": "Human-AI Collaborative Data Science Using Visual Workflows",
-          "last_update_int": 1797430262,
-          "last_update_txt": "<span style='color: #070;'>&lt;30 minutes ago</span>",
+          "last_update_int": 1797457632,
+          "last_update_txt": "<span style='color: #070;'>&lt; 2 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -7429,16 +7282,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=incubator-texera-site.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/texera/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/texera/issues",
       "wiki": "https://github.com/apache/texera/wiki",
       "www": "http://texera.apache.org"
     },
-    "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ]
-    ]
+    "zFixMeList": []
   },
   "toree": {
     "description": "Toree provides applications with a mechanism to interactively and remotely\n            access Apache Spark.",
@@ -7715,8 +7563,8 @@
         "incubator-xtable",
         {
           "description": "Apache XTable (incubating) is a cross-table converter for lak...",
-          "last_update_int": 1796679380,
-          "last_update_txt": "9 days ago",
+          "last_update_int": 1797455310,
+          "last_update_txt": "<span style='color: #070;'>&lt; 4 hours ago</span>",
           "nocommit": false
         }
       ],
@@ -7739,15 +7587,11 @@
       "git": "https://gitbox.apache.org/repos/asf?p=incubator-xtable.git;a=tree;hb=HEAD",
       "keys": "https://downloads.apache.org/incubator/xtable/KEYS",
       "svn": "",
-      "tracker": "",
+      "tracker": "https://github.com/apache/incubator-xtable/issues",
       "wiki": "",
       "www": "http://xtable.apache.org"
     },
     "zFixMeList": [
-      [
-        "10",
-        "Has not provided an issue tracker link"
-      ],
       [
         "18",
         "Has not provided a wiki link"
