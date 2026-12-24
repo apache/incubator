@@ -1,0 +1,293 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+               "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+  Licensed to the Apache Software Foundation (ASF) under one
+  or more contributor license agreements.  See the NOTICE file
+  distributed with this work for additional information
+  regarding copyright ownership.  The ASF licenses this file
+  to you under the Apache License, Version 2.0 (the
+  "License"); you may not use this file except in compliance
+  with the License.  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing,
+  software distributed under the License is distributed on an
+  "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+  KIND, either express or implied.  See the License for the
+  specific language governing permissions and limitations
+  under the License. 
+-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <link rel="stylesheet" href="../style/bootstrap-1-3-0-min.css" type="text/css" />
+  <link rel="stylesheet" href="../style/style.css" type="text/css" />
+  <script src="https://www.apachecon.com/event-images/snippet.js"></script>
+        <title>Apache Logforth Codebase Intellectual Property (IP) Clearance Status - Apache Incubator</title>
+  
+ </head>
+ <body>
+ <div class="container">
+  <div class="row"><div class="span6"><a href="https://www.apache.org/"><img src="http://www.apache.org/img/asf_logo.png" alt="The Apache Software Foundation" border="0" style="margin-top: 2px" height="88"/></a></div>
+<div class="span7"><a href="/"><img src="https://incubator.apache.org/images/incubator_feather_egg_logo_sm.png" alt="The Apache Software Foundation Incubator" border="0" style="margin-top: 2px" height="88"/></a></div>
+<div class="span2"><a href="https://www.apache.org/foundation/contributing.html"><img src="https://www.apache.org/images/SupportApache-small.png" height="100" width="100"/></a></div>
+</div>
+  <div class="row"><div class="span16"><hr noshade="noshade" size="1"/></div></div>
+  <div class="row">
+   <div class="span4">
+    <form action="http://www.google.com/search" method="get">
+     <input value="incubator.apache.org" name="sitesearch" type="hidden"/>
+     <input size="20" name="q" id="query" type="text" value="search..."
+      onclick="if(this.value == 'search...') {this.value = ''}"/>
+     <input name="Search" value="Go" type="submit"/>
+    </form>
+          <div class="menuheader">General</div>
+    <menu compact="compact">
+          <li><a href="../index.html">Welcome</a></li> 
+          <li><a href="../cookbook/">Incubator Cookbook</a></li> 
+          <li><a href="../policy/incubation.html">Incubation Policy</a></li> 
+          <li><a href="../guides/roles_and_responsibilities.html">Roles and Responsibilities</a></li> 
+          <li><a href="../faq.html">General FAQ</a></li> 
+          <li><a href="http://wiki.apache.org/incubator">Incubator Wiki</a></li> 
+          <li><a href="../whoweare.html">Who We Are</a></li> 
+            </menu>
+      <div class="menuheader">Status</div>
+    <menu compact="compact">
+          <li><a href="../projects">Project List</a></li> 
+          <li><a href="../clutch">Clutch Report</a></li> 
+          <li><a href="../ip-clearance">IP Clearance</a></li> 
+            </menu>
+      <div class="menuheader">Entry Guides</div>
+    <menu compact="compact">
+          <li><a href="../guides/proposal.html">Proposal Guide</a></li> 
+            </menu>
+      <div class="menuheader">Podling Guides</div>
+    <menu compact="compact">
+          <li><a href="../guides/committer.html">Podling Committers</a></li> 
+          <li><a href="../guides/ppmc.html">Podling PMC (PPMC)</a></li> 
+          <li><a href="../guides/mentor.html">Podling Mentor</a></li> 
+          <li><a href="../guides/releasemanagement.html">Podling Releases</a></li> 
+          <li><a href="../guides/branding.html">Podling Branding/Publicity</a></li> 
+          <li><a href="../guides/sites.html">Podling Websites</a></li> 
+          <li><a href="../guides/graduation.html">Graduation</a></li> 
+          <li><a href="../guides/retirement.html">Retirement</a></li> 
+            </menu>
+      <div class="menuheader">Other Guides</div>
+    <menu compact="compact">
+          <li><a href="../guides/participation.html">Participation</a></li> 
+          <li><a href="../faq.html">General FAQ</a></li> 
+          <li><a href="../guides/chair.html">IPMC Chair</a></li> 
+          <li><a href="../guides/lists.html">Mailing Lists</a></li> 
+          <li><a href="../guides/website.html">Incubator Website</a></li> 
+            </menu>
+      <div class="menuheader">ASF</div>
+    <menu compact="compact">
+          <li><a href="http://www.apache.org/foundation/how-it-works.html">How Apache Works</a></li> 
+          <li><a href="http://www.apache.org/dev/">Developer Documentation</a></li> 
+          <li><a href="http://www.apache.org/foundation/">Foundation</a></li> 
+          <li><a href="http://www.apache.org/foundation/sponsorship.html">Sponsor Apache</a></li> 
+          <li><a href="http://www.apache.org/foundation/thanks.html">Thanks</a></li> 
+            </menu>
+    <div id="menuheader">
+      <a class="acevent" data-format="square" data-width="135" data-mode="light" data-event="random"></a>
+    </div>
+   </div>
+   
+   <div class="span12">
+            <h2 id='Apache+Logforth+Codebase+Intellectual+Property+%28IP%29+Clearance+Status'><img src="../images/redarrow.gif" />Apache Logforth Codebase Intellectual Property (IP) Clearance Status</h2>
+<div class="section-content">
+</div>
+        <h2 id='Description'><img src="../images/redarrow.gif" />Description</h2>
+<div class="section-content">
+<p>
+        Logforth is a composable structured logging framework for Rust, providing a
+        zero-dependency core, pluggable appenders, layouts, filters, and diagnostic
+        contexts, along with bridges to standard Rust logging facades.
+      </p>
+<p>
+        Provenance chain:
+      </p>
+<ul>
+        <li>Developed outside the ASF as a community open-source project under
+            <a href="https://github.com/fast/logforth">https://github.com/fast/logforth</a>,
+            primarily authored by Zili Chen (<code>tison</code>) with contributions from
+            community members.</li>
+        <li>Donated to the Apache Logging Services PMC to be maintained as a subproject
+            in <a href="https://github.com/apache/logging-logforth">apache/logging-logforth</a>.
+            Community discussion on <code>dev@logging.apache.org</code>:
+            <a href="https://lists.apache.org/thread/zfoj33lycsxo164k9f8czst6nllv8rjd">https://lists.apache.org/thread/zfoj33lycsxo164k9f8czst6nllv8rjd</a>;
+            adoption VOTE and RESULT:
+            <a href="https://lists.apache.org/thread/vt9s6vdlcvxy38r2bfhk20m4l1m950ml">https://lists.apache.org/thread/vt9s6vdlcvxy38r2bfhk20m4l1m950ml</a>.</li>
+        <li>All contributions were made as individual community work (not work for hire
+            owned by a corporate entity), licensed under the Apache License, Version 2.0.
+            No Corporate CLA or Software Grant Agreement is required. Contributor
+            notification and consent are recorded on
+            <a href="https://github.com/fast/logforth/issues/497">fast/logforth#497</a>.</li>
+      </ul>
+</div>
+        <h2 id='Project+info'><img src="../images/redarrow.gif" />Project info</h2>
+<div class="section-content">
+<ul>
+        <li>Which PMC will be responsible for the code: <strong>Apache Logging Services PMC</strong></li>
+      </ul>
+<ul>
+        <li>Into which existing project/module: a new repository
+            (<code>apache/logging-logforth</code>) under the Apache Logging Services PMC</li>
+      </ul>
+<ul>
+        <li>Officer or member managing donation: <strong>Zili Chen</strong>
+            (ASF Member, Apache Logging Services PMC, <code>tison@apache.org</code>)</li>
+      </ul>
+<p>
+        <em>Completed tasks are shown by the completion date (YYYY-MM-dd).</em>
+      </p>
+<h3 id='Identify+the+codebase'>Identify the codebase</h3>
+<div class="section-content">
+<table class="colortable" width="100%">
+          <tr>
+            <th>date</th>
+            <th>item</th>
+          </tr>
+          <tr>
+            <td>2026-12-24</td>
+            <td>If applicable, make sure that any associated name does not already
+                exist and is not already trademarked for an existing software
+                product. USPTO trademark searches returned 0 matches; tracked under
+                <a href="https://issues.apache.org/jira/browse/PODLINGNAMESEARCH-266">PODLINGNAMESEARCH-266</a>.</td>
+          </tr>
+          <tr>
+            <td>2026-12-24</td>
+            <td>Donated codebase: <a href="https://github.com/fast/logforth">https://github.com/fast/logforth</a>
+                at commit <code>25d4aa0cba0120bd3257b1bc2105d037c3debb8f</code>
+                (commit-date <code>2026-12-23</code>, "refactor(append-async): unify log and flush sends (#495)").
+                Repository history begins at commit
+                <code>bc995bf9e222244caeadfb3889e3d835fcedf4bb</code>
+                (commit-date <code>2024-07-31</code>, "chore: initialize").</td>
+          </tr>
+        </table>
+<p>
+          SHA-256 sum for donated software snapshot:
+          <code>edb3b76697f538bb2c04a13591dfd1c0a84b429b9e38fd5b2710f83d04056a90</code>
+          (computed via <code>git archive 25d4aa0cba0120bd3257b1bc2105d037c3debb8f | shasum -a 256</code>,
+          git 2.56.0).
+        </p>
+<h4 id='Copyright'>Copyright</h4>
+<div class="section-content">
+<table class="colortable" width="100%">
+            <tr>
+              <th>date</th>
+              <th>item</th>
+            </tr>
+            <tr>
+              <td>2026-12-24</td>
+              <td>Check and make sure that the papers that transfer rights to the ASF
+                  have been received. No Software Grant Agreement or Corporate CLA is
+                  required: the codebase was developed by the community under the
+                  Apache License, Version 2.0, active committers have ASF ICLAs on file,
+                  and contributor consent is being collected and recorded on
+                  <a href="https://github.com/fast/logforth/issues/497">fast/logforth#497</a>.</td>
+            </tr>
+            <tr>
+              <td>2026-12-24</td>
+              <td>Check and make sure that the files that have been donated have been
+                  updated to reflect the new ASF copyright. Existing headers use the
+                  community collective label <code>Copyright 2024 FastLabs Developers</code>
+                  (not a corporate entity) and will be updated to the standard ASF
+                  source license header upon repository transfer, with LICENSE and
+                  NOTICE verified prior to the first ASF release.</td>
+            </tr>
+          </table>
+<p>
+            Identify name recorded for software grant: <em>N/A - the original code was
+            developed by the community under the Apache License, Version 2.0, not by a
+            company; active committers have ICLAs on file and contributors were notified
+            for consent on <a href="https://github.com/fast/logforth/issues/497">fast/logforth#497</a>.</em>
+          </p>
+</div>
+<h4 id='Verify+distribution+rights'>Verify distribution rights</h4>
+<div class="section-content">
+<p>
+            The original code was developed under the Apache License, Version 2.0.
+            All human contributors from Git history and pull requests were notified on
+            <a href="https://github.com/fast/logforth/issues/497">fast/logforth#497</a>.
+          </p>
+<table class="colortable" width="100%">
+            <tr>
+              <th>date</th>
+              <th>item</th>
+            </tr>
+            <tr>
+              <td>2026-12-24</td>
+              <td>Check that all active committers have a signed CLA on record.
+                  ICLAs are on file for the following committers/contributors
+                  (listed by ASF ID):
+                  <code>tison</code> (Zili Chen),
+                  <code>andylokandy</code> (Andy Lok),
+                  <code>fanrui</code> (Rui Fan),
+                  <code>tennyzhuang</code> (Tenny Zhuang),
+                  <code>xuanwo</code> (Hao Ding),
+                  <code>ariesdevil</code> (Yijun Zhao),
+                  <code>zuston</code> (Junfan Zhang).
+                  All contributors have been contacted on
+                  <a href="https://github.com/fast/logforth/issues/497">fast/logforth#497</a>
+                  to confirm consent (+1) and file an ICLA where applicable; 10+
+                  contributors have already confirmed +1 with no concerns raised.</td>
+            </tr>
+            <tr>
+              <td>2026-12-24</td>
+              <td>Remind active committers that they are responsible for ensuring that
+                  a Corporate CLA is recorded if such is required to authorize their
+                  contributions under their individual CLA.</td>
+            </tr>
+            <tr>
+              <td>2026-12-24</td>
+              <td>Check and make sure that for all items included with the distribution
+                  that are not under the Apache license, we have the right to combine
+                  with Apache-licensed code and redistribute. Verified: all first-party
+                  source is Apache-2.0, and the only third-party algorithm reference in
+                  <code>libs/syslog</code> (Howard Hinnant's civil date algorithm) is
+                  explicitly placed in the public domain with attribution retained.</td>
+            </tr>
+            <tr>
+              <td>2026-12-24</td>
+              <td>Check and make sure that all items depended upon by the project are
+                  covered by one or more of the approved licenses (ASF Category A/B).
+                  Audited all 199 resolved crates in <code>Cargo.lock</code>: all
+                  dependencies are under ASF-compatible permissive licenses (Apache-2.0,
+                  MIT, BSD, Zlib, ISC, Unicode-3.0, etc.); no Category X (GPL/LGPL/AGPL)
+                  dependencies are required.</td>
+            </tr>
+          </table>
+<p>
+            The result of the above checks: Logforth is distributed under the
+            Apache License, Version 2.0 with no incompatible third-party dependencies.
+          </p>
+</div>
+</div>
+<h3 id='Organizational+acceptance+of+responsibility+for+the+project'>Organizational acceptance of responsibility for the project</h3>
+<div class="section-content">
+<p>
+          Related VOTEs:
+          <a href="https://lists.apache.org/thread/vt9s6vdlcvxy38r2bfhk20m4l1m950ml">https://lists.apache.org/thread/vt9s6vdlcvxy38r2bfhk20m4l1m950ml</a>
+          (Apache Logging Services PMC adoption vote passed on 2026-12-23 with
+          8 binding +1, 4 non-binding +1, 0 binding -1, 1 non-binding -1).
+        </p>
+</div>
+</div>
+       </div>
+   </div>
+  
+   <div class="row"><div class="span16"><hr noshade="noshade" size="1"/></div></div>
+  <div class="row">
+   <div class="span16 footer">
+     Copyright &#169; 2009-2026 The Apache Software Foundation<br />
+     Licensed under the <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>.<br/>
+     Apache Incubator, Apache, the Apache feather logo, and the Apache Incubator project logo are trademarks of The Apache Software Foundation.
+     
+     
+    </div>
+  </div>
+ </div> 
+ </body>
+</html>
